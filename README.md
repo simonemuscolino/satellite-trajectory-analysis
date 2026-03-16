@@ -1,22 +1,30 @@
-# Satellite Trajectory Analysis
+# Satellite Trajectory Analysis Tool
 
-This project provides an interactive Python tool for visualizing satellite orbits and analyzing orbital parameters.
+Python-based interactive tool for visualizing satellite orbital parameters and analyzing orbital trajectories.
 
-The application allows users to modify the six classical Keplerian elements and observe their effect on the satellite trajectory in real time.
+This application provides an interactive graphical interface where users can modify Keplerian orbital elements and visualize the resulting satellite orbit in real time.
+
+The project combines concepts from orbital mechanics with Python-based scientific computing and data visualization.
 
 ---
 
 ## Features
 
-• Interactive graphical interface (Tkinter)
+• Interactive GUI built with Tkinter  
+• Adjustable Keplerian orbital elements using sliders  
+• 3D visualization of satellite orbits  
+• Altitude vs time analysis using SGP4 propagation  
+• Export orbital parameters to CSV  
 
-• 3D visualization of satellite orbits
+---
 
-• Satellite altitude propagation using real TLE data
+## Technologies Used
 
-• Export of orbital parameters to CSV
-
-• Adjustable orbital elements using sliders
+Python  
+NumPy  
+Matplotlib  
+Tkinter  
+SGP4 orbital propagation  
 
 ---
 
@@ -59,7 +67,9 @@ The altitude propagation uses Two-Line Element (TLE) data and the SGP4 orbit pro
 
 ---
 
-## Author
+## Future Improvements
 
-Simone Muscolino  
-Aerospace Engineering
+• Add perturbation modeling  
+• Implement additional orbit propagation models  
+• Add real satellite TLE import  
+• Improve visualization capabilities
