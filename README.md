@@ -38,7 +38,7 @@ pip install -r requirements.txt
 
 Run the application with:
 
-python satellite_gui.py
+Satellite_trajectory_analysis.py
 
 The GUI allows users to adjust orbital parameters and visualize the resulting orbit.
 
