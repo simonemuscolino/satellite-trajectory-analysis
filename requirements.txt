@@ -1,0 +1,5 @@
+numpy
+matplotlib
+sgp4
+PyAstronomy
+sv-ttk
